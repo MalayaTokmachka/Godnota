@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <title>CompMaster — Контакты</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>⚙️ CompMaster</h1>
+        <p>Сборка игровых компьютеров и ПК под заказ</p>
+    </header>
+
+    <nav>
+        <a href="index.html"> Главная</a>
+        <a href="catalog.html"> Каталог</a>
+        <a href="gallery.html"> Галерея</a>
+        <a href="contacts.html"> Контакты</a>
+    </nav>
+
+    <main>
+
+        <h2>Свяжитесь с нами</h2>
+
+
+        <table style="max-width: 500px;">
+            <thead>
+                <tr>
+                    <th>Способ связи</th>
+                    <th>Данные</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>📞 Телефон</td>
+                    <td>+7 (999) 123-45-67</td>
+                </tr>
+                <tr>
+                    <td>📧 Email</td>
+                    <td>info@compmaster.ru</td>
+                </tr>
+                <tr>
+                    <td>📍 Адрес</td>
+                    <td>г. Москва, ул. Компьютерная, 7</td>
+                </tr>
+                <tr>
+                    <td>🕐 Режим работы</td>
+                    <td>Пн–Сб: 10:00 – 20:00</td>
+                </tr>
+                <tr>
+                    <td>💬 ВКонтакте</td>
+                    <td>vk.com/compmaster</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>Оставьте заявку</h2>
+        <p>Заполните форму и мы свяжемся с вами в течение часа</p>
+
+        <form>
+            <label for="name">Ваше имя:</label><br>
+            <input type="text" id="name" placeholder="Введите ваше имя" required>
+
+            <label for="email">Ваш Email:</label><br>
+            <input type="email" id="email" placeholder="example@mail.ru" required>
+
+            <label for="phone">Телефон:</label><br>
+            <input type="tel" id="phone" placeholder="+7 (___) ___-__-__">
+
+            <label for="budget">Примерный бюджет:</label><br>
+            <select id="budget">
+                <option value="">— Выберите бюджет —</option>
+                <option value="30k">до 40 000 ₽</option>
+                <option value="70k">40 000 – 80 000 ₽</option>
+                <option value="130k">80 000 – 150 000 ₽</option>
+                <option value="250k">свыше 150 000 ₽</option>
+            </select>
+
+            <label for="message">Комментарий (для чего нужен ПК):</label><br>
+            <textarea id="message" rows="4" placeholder="Например: игры в 4K, монтаж видео, работа в офисе..."></textarea>
+
+            <button type="button" onclick="submitForm()">Отправить заявку</button>
+        </form>
+
+
+        <h2>Как нас найти</h2>
+        <ul class="advantages">
+            <li> - Метро «Технопарк» — 5 минут пешком</li>
+            <li> - Автобус №67, остановка «Компьютерная улица»</li>
+            <li> - Парковка бесплатная во дворе</li>
+        </ul>
+
+        <h2>Мы на карте</h2>
+        <iframe
+            width="100%"
+            height="300"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=37.60,55.72,37.65,55.76&layer=mapnik"
+            title="Карта расположения CompMaster"
+            style="border-radius: 12px; border: 2px solid #0f3460;">
+        </iframe>
+
+    </main>
+
+    <footer>
+        <p>© 2026 CompMaster — Сборка ПК под заказ | г. Москва, ул. Компьютерная, 7</p>
+    </footer>
+
+
+
+
+
+
+    <script>
+        function submitForm() {
+            var name = document.getElementById("name").value;
+            if (name === "") {
+                alert("Пожалуйста, введите ваше имя!");
+                return;
+            }
+            alert("Спасибо, " + name + "! Ваша заявка принята. Мы свяжемся с вами в ближайшее время.");
+        }
+    </script>
+
+</body>
+</html>

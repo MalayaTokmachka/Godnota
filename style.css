@@ -1,0 +1,254 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #16213e;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 3px solid #e94560;
+}
+
+header h1 {
+    color: #e94560;
+    margin: 0;
+    font-size: 2.2em;
+}
+
+header p {
+    color: #a0a0b0;
+    margin: 5px 0 0;
+}
+
+nav {
+    background-color: #0f3460;
+    text-align: center;
+    padding: 12px;
+}
+
+nav a {
+    background-color: #e94560;
+    color: white;
+    padding: 10px 22px;
+    text-decoration: none;
+    margin: 5px;                   
+    display: inline-block;        
+    border-radius: 8px;           
+    font-weight: bold;           
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+nav a:hover {
+    background-color: #c0392b;   
+    transform: scale(1.07);   
+}
+
+
+
+
+main {
+    max-width: 960px;        
+    margin: 30px auto;          
+    padding: 0 20px;              
+}
+
+h2 {
+    color: #e94560;        
+    border-bottom: 2px solid #e94560; 
+    padding-bottom: 6px;
+}
+
+
+.cards {
+    display: flex;            
+    flex-wrap: wrap;               
+    gap: 20px;                 
+    justify-content: center;      
+}
+
+
+.card {
+    background-color: #16213e;   
+    border: 1px solid #0f3460;     
+    border-radius: 12px;           
+    padding: 20px;                
+    width: 260px;                
+    text-align: center;       
+}
+
+
+.card .icon {
+    font-size: 2.5em;            
+    margin-bottom: 10px;        
+}
+
+
+
+table {
+    width: 100%;                 
+    border-collapse: collapse;     
+    margin-top: 15px;        
+}
+
+
+th, td {
+    border: 1px solid #0f3460;    
+    padding: 12px 15px;          
+    text-align: left;        
+}
+
+
+th {
+    background-color: #0f3460; 
+    color: #e94560;             
+}
+
+tr:nth-child(even) {
+    background-color: #16213e;
+}
+
+
+
+
+
+
+.gallery {
+    display: flex;             
+    flex-wrap: wrap;           
+    gap: 15px;                 
+    justify-content: center;    
+    margin-top: 15px;         
+}
+
+.gallery-item {
+    background-color: #16213e;  
+    border: 2px solid #0f3460;     
+    border-radius: 10px;          
+    padding: 10px;                
+    text-align: center;           
+    width: 200px;                 
+}
+
+.gallery-item img {
+    width: 100%;                   
+    border-radius: 8px;            
+    height: 140px;                
+    object-fit: cover;            
+}
+
+.gallery-item p {
+    margin: 8px 0 0;              
+    font-size: 0.9em;             
+    color: #a0a0b0;              
+}
+
+
+
+
+
+form {
+    background-color: #16213e; 
+    padding: 25px;              
+    border-radius: 12px;         
+    max-width: 500px;         
+    margin-top: 15px;      
+}
+
+
+form input,
+form textarea,
+form select {
+    width: 100%;                
+    padding: 10px;                
+    margin-bottom: 15px;      
+    background-color: #0f3460;     
+    border: 1px solid #e94560;    
+    border-radius: 6px;            
+    color: #e0e0e0;               
+    font-size: 1em;                
+    box-sizing: border-box;        
+}
+
+form button {
+    background-color: #e94560;     
+    color: white;               
+    border: none;                 
+    padding: 12px 30px;         
+    font-size: 1em;               
+    border-radius: 8px;           
+    cursor: pointer;              
+    transition: background-color 0.3s; 
+}
+
+form button:hover {
+    background-color: #c0392b; 
+}
+
+
+
+
+footer {
+    background-color: #16213e;     
+    text-align: center;        
+    padding: 15px;               
+    margin-top: 40px;            
+    color: #606080;
+    border-top: 2px solid #0f3460; 
+}
+
+
+
+
+
+
+.banner {
+    background-color: #0f3460;    
+    border-radius: 12px;         
+    padding: 30px;                
+    text-align: center;           
+    margin-bottom: 30px;         
+}
+
+.banner img {
+    width: 100%;                  
+    border-radius: 10px;         
+    max-height: 250px;        
+    object-fit: cover;        
+}
+
+
+.btn {
+    background-color: #e94560;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1em;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 10px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn:hover {
+    background-color: #c0392b;
+    transform: scale(1.05);
+}
+
+
+ul.advantages {
+    list-style: none;             
+    padding: 0;
+}
+
+ul.advantages li {
+    padding: 8px 0;                
+    padding-left: 10px;            
+    border-left: 3px solid #e94560; 
+    margin-bottom: 8px;           
+}
